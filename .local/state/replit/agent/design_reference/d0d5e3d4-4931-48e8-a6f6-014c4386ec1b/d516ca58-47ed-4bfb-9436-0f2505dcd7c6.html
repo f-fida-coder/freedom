@@ -1,0 +1,777 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CrazyBet - Online Casino & Sports Betting</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'dark-primary': '#0a0b0f',
+                        'dark-secondary': '#1a1b23',
+                        'dark-tertiary': '#2a2b35',
+                        'accent-blue': '#3b82f6',
+                        'accent-purple': '#8b5cf6',
+                        'accent-orange': '#f97316',
+                        'accent-green': '#10b981',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .banner-carousel::-webkit-scrollbar {
+            display: none;
+        }
+        .banner-carousel {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .game-grid::-webkit-scrollbar {
+            display: none;
+        }
+        .game-grid {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-dark-primary text-white font-inter overflow-x-hidden">
+
+    <!-- @COMPONENT: Header -->
+    <header class="bg-dark-secondary border-b border-gray-800 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <div class="flex items-center space-x-4">
+                    <div class="text-2xl font-bold">
+                        <span class="text-accent-orange">Crazy</span><span class="text-white">Bet</span>
+                    </div>
+                </div>
+
+                <!-- Main Navigation -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#" class="text-white hover:text-accent-orange transition-colors">Home</a>
+                    <a href="#" class="text-gray-300 hover:text-accent-orange transition-colors">Casino</a>
+                    <a href="#" class="text-gray-300 hover:text-accent-orange transition-colors">Sports</a>
+                    <a href="#" class="text-gray-300 hover:text-accent-orange transition-colors">Live Casino</a>
+                    <a href="#" class="text-gray-300 hover:text-accent-orange transition-colors">Promotions</a>
+                </nav>
+
+                <!-- Right Side Actions -->
+                <div class="flex items-center space-x-4">
+                    <div class="hidden md:flex items-center space-x-2">
+                        <button class="bg-accent-blue hover:bg-blue-600 px-4 py-2 rounded-lg font-medium transition-colors">
+                            Login
+                        </button>
+                        <button class="bg-accent-orange hover:bg-orange-600 px-4 py-2 rounded-lg font-medium transition-colors">
+                            Sign Up
+                        </button>
+                    </div>
+                    <div class="flex items-center space-x-2 text-sm">
+                        <span class="text-gray-300">Live Support</span>
+                        <div class="bg-dark-tertiary px-2 py-1 rounded">English</div>
+                    </div>
+                    <button class="md:hidden text-white">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- @END_COMPONENT: Header -->
+
+    <!-- @COMPONENT: SideNavigation -->
+    <div class="fixed left-0 top-16 bottom-0 w-20 bg-dark-secondary border-r border-gray-800 z-40 hidden lg:block">
+        <div class="flex flex-col items-center py-6 space-y-6">
+            <div class="flex flex-col items-center space-y-2 cursor-pointer group">
+                <div class="w-12 h-12 bg-dark-tertiary rounded-lg flex items-center justify-center group-hover:bg-accent-orange transition-colors">
+                    <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/categories/casino/house.webp" alt="Home" class="w-6 h-6">
+                </div>
+                <span class="text-xs text-gray-400 group-hover:text-white">Home</span>
+            </div>
+            
+            <div class="flex flex-col items-center space-y-2 cursor-pointer group">
+                <div class="w-12 h-12 bg-dark-tertiary rounded-lg flex items-center justify-center group-hover:bg-accent-orange transition-colors">
+                    <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/categories/casino/minigames.webp" alt="Originals" class="w-6 h-6">
+                </div>
+                <span class="text-xs text-gray-400 group-hover:text-white">Originals</span>
+            </div>
+
+            <div class="flex flex-col items-center space-y-2 cursor-pointer group">
+                <div class="w-12 h-12 bg-dark-tertiary rounded-lg flex items-center justify-center group-hover:bg-accent-orange transition-colors">
+                    <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/categories/casino/crown.webp" alt="Most Played" class="w-6 h-6">
+                </div>
+                <span class="text-xs text-gray-400 group-hover:text-white">Most Played</span>
+            </div>
+
+            <div class="flex flex-col items-center space-y-2 cursor-pointer group">
+                <div class="w-12 h-12 bg-dark-tertiary rounded-lg flex items-center justify-center group-hover:bg-accent-orange transition-colors">
+                    <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/categories/casino/live-casino.webp" alt="Live Casino" class="w-6 h-6">
+                </div>
+                <span class="text-xs text-gray-400 group-hover:text-white">Live Casino</span>
+            </div>
+
+            <div class="flex flex-col items-center space-y-2 cursor-pointer group">
+                <div class="w-12 h-12 bg-dark-tertiary rounded-lg flex items-center justify-center group-hover:bg-accent-orange transition-colors">
+                    <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/categories/casino/slots.webp" alt="Slots" class="w-6 h-6">
+                </div>
+                <span class="text-xs text-gray-400 group-hover:text-white">Slots</span>
+            </div>
+
+            <!-- Sports icons -->
+            <div class="w-full h-px bg-gray-700 my-4"></div>
+            
+            <div class="flex flex-col items-center space-y-2 cursor-pointer group">
+                <div class="w-12 h-12 bg-dark-tertiary rounded-lg flex items-center justify-center group-hover:bg-accent-blue transition-colors">
+                    <i class="fas fa-vote-yea text-white text-lg"></i>
+                </div>
+                <span class="text-xs text-gray-400 group-hover:text-white">My Bets</span>
+            </div>
+
+            <div class="flex flex-col items-center space-y-2 cursor-pointer group">
+                <div class="w-12 h-12 bg-dark-tertiary rounded-lg flex items-center justify-center group-hover:bg-accent-blue transition-colors">
+                    <i class="fas fa-basketball-ball text-white text-lg"></i>
+                </div>
+                <span class="text-xs text-gray-400 group-hover:text-white">Basketball</span>
+            </div>
+
+            <div class="flex flex-col items-center space-y-2 cursor-pointer group">
+                <div class="w-12 h-12 bg-dark-tertiary rounded-lg flex items-center justify-center group-hover:bg-accent-blue transition-colors">
+                    <i class="fas fa-futbol text-white text-lg"></i>
+                </div>
+                <span class="text-xs text-gray-400 group-hover:text-white">Football</span>
+            </div>
+        </div>
+    </div>
+    <!-- @END_COMPONENT: SideNavigation -->
+
+    <!-- Main Content -->
+    <main class="lg:ml-20 min-h-screen">
+        
+        <!-- @COMPONENT: PromotionalBanners -->
+        <section class="py-6 px-4">
+            <div class="max-w-7xl mx-auto">
+                <div class="banner-carousel flex space-x-4 overflow-x-auto pb-4">
+                    <!-- Greek Holiday Banner -->
+                    <div class="flex-shrink-0 w-96 h-48 rounded-xl overflow-hidden cursor-pointer hover:scale-105 transition-transform">
+                        <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/banners/casino/desktop/en/greek-holiday.jpg?format=webp" 
+                             alt="Greek Holiday Promotion" class="w-full h-full object-cover">
+                    </div>
+                    
+                    <!-- Birthday Celebrations -->
+                    <div class="flex-shrink-0 w-96 h-48 rounded-xl overflow-hidden cursor-pointer hover:scale-105 transition-transform">
+                        <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/banners/casino/desktop/en/bdaycelebrations.jpg?format=webp" 
+                             alt="Birthday Celebrations" class="w-full h-full object-cover">
+                    </div>
+                    
+                    <!-- Double Bonus Deposit -->
+                    <div class="flex-shrink-0 w-96 h-48 rounded-xl overflow-hidden cursor-pointer hover:scale-105 transition-transform">
+                        <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/banners/casino/desktop/en/double-bonus-deposit.jpg?format=webp" 
+                             alt="Double Bonus Deposit" class="w-full h-full object-cover">
+                    </div>
+                    
+                    <!-- Sports Bonus -->
+                    <div class="flex-shrink-0 w-96 h-48 rounded-xl overflow-hidden cursor-pointer hover:scale-105 transition-transform">
+                        <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/banners/casino/desktop/en/free-100-eur-sports.jpg?format=webp" 
+                             alt="Sports Bonus" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- @END_COMPONENT: PromotionalBanners -->
+
+        <!-- @COMPONENT: CasinoCategories -->
+        <section class="py-6 px-4">
+            <div class="max-w-7xl mx-auto">
+                <h2 class="text-2xl font-bold mb-6">Casino Games</h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 xl:grid-cols-8 gap-4">
+                    <!-- Casino Category Cards -->
+                    <div class="bg-dark-secondary rounded-xl p-4 hover:bg-dark-tertiary transition-colors cursor-pointer group">
+                        <div class="flex flex-col items-center space-y-2">
+                            <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/categories/casino/minigames.webp" 
+                                 alt="Originals" class="w-12 h-12 group-hover:scale-110 transition-transform">
+                            <span class="text-sm font-medium text-center">Originals</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-dark-secondary rounded-xl p-4 hover:bg-dark-tertiary transition-colors cursor-pointer group">
+                        <div class="flex flex-col items-center space-y-2">
+                            <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/categories/casino/crown.webp" 
+                                 alt="Most Played" class="w-12 h-12 group-hover:scale-110 transition-transform">
+                            <span class="text-sm font-medium text-center">Most Played</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-dark-secondary rounded-xl p-4 hover:bg-dark-tertiary transition-colors cursor-pointer group">
+                        <div class="flex flex-col items-center space-y-2">
+                            <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/categories/casino/live-casino.webp" 
+                                 alt="Live Casino" class="w-12 h-12 group-hover:scale-110 transition-transform">
+                            <span class="text-sm font-medium text-center">Live Casino</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-dark-secondary rounded-xl p-4 hover:bg-dark-tertiary transition-colors cursor-pointer group">
+                        <div class="flex flex-col items-center space-y-2">
+                            <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/categories/casino/slots.webp" 
+                                 alt="Slots" class="w-12 h-12 group-hover:scale-110 transition-transform">
+                            <span class="text-sm font-medium text-center">Slots</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-dark-secondary rounded-xl p-4 hover:bg-dark-tertiary transition-colors cursor-pointer group">
+                        <div class="flex flex-col items-center space-y-2">
+                            <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/categories/casino/minigames.webp" 
+                                 alt="Mini Games" class="w-12 h-12 group-hover:scale-110 transition-transform">
+                            <span class="text-sm font-medium text-center">Mini Games</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-dark-secondary rounded-xl p-4 hover:bg-dark-tertiary transition-colors cursor-pointer group">
+                        <div class="flex flex-col items-center space-y-2">
+                            <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/categories/casino/new.webp" 
+                                 alt="New Releases" class="w-12 h-12 group-hover:scale-110 transition-transform">
+                            <span class="text-sm font-medium text-center">New Releases</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-dark-secondary rounded-xl p-4 hover:bg-dark-tertiary transition-colors cursor-pointer group">
+                        <div class="flex flex-col items-center space-y-2">
+                            <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/categories/casino/game-show.webp" 
+                                 alt="Game Show" class="w-12 h-12 group-hover:scale-110 transition-transform">
+                            <span class="text-sm font-medium text-center">Game Show</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-dark-secondary rounded-xl p-4 hover:bg-dark-tertiary transition-colors cursor-pointer group">
+                        <div class="flex flex-col items-center space-y-2">
+                            <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/categories/casino/table-games.webp" 
+                                 alt="Table Games" class="w-12 h-12 group-hover:scale-110 transition-transform">
+                            <span class="text-sm font-medium text-center">Table Games</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-dark-secondary rounded-xl p-4 hover:bg-dark-tertiary transition-colors cursor-pointer group">
+                        <div class="flex flex-col items-center space-y-2">
+                            <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/categories/casino/bonus-buy.webp" 
+                                 alt="Bonus Buy" class="w-12 h-12 group-hover:scale-110 transition-transform">
+                            <span class="text-sm font-medium text-center">Bonus Buy</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-dark-secondary rounded-xl p-4 hover:bg-dark-tertiary transition-colors cursor-pointer group">
+                        <div class="flex flex-col items-center space-y-2">
+                            <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/categories/casino/blackjack.webp" 
+                                 alt="Blackjack" class="w-12 h-12 group-hover:scale-110 transition-transform">
+                            <span class="text-sm font-medium text-center">Blackjack</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-dark-secondary rounded-xl p-4 hover:bg-dark-tertiary transition-colors cursor-pointer group">
+                        <div class="flex flex-col items-center space-y-2">
+                            <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/categories/casino/roulette.webp" 
+                                 alt="Roulette" class="w-12 h-12 group-hover:scale-110 transition-transform">
+                            <span class="text-sm font-medium text-center">Roulette</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-dark-secondary rounded-xl p-4 hover:bg-dark-tertiary transition-colors cursor-pointer group">
+                        <div class="flex flex-col items-center space-y-2">
+                            <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/categories/casino/baccarat.webp" 
+                                 alt="Baccarat" class="w-12 h-12 group-hover:scale-110 transition-transform">
+                            <span class="text-sm font-medium text-center">Baccarat</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- @END_COMPONENT: CasinoCategories -->
+
+        <!-- @COMPONENT: FeaturedGames -->
+        <section class="py-6 px-4">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex items-center justify-between mb-6">
+                    <div class="flex items-center space-x-3">
+                        <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/categories/casino/slots.webp" alt="Featured" class="w-8 h-8">
+                        <h2 class="text-2xl font-bold">Featured</h2>
+                    </div>
+                    <a href="#" class="text-accent-orange hover:text-orange-400 transition-colors">View all</a>
+                </div>
+                
+                <div class="game-grid flex space-x-4 overflow-x-auto pb-4">
+                    <!-- Game Card -->
+                    <div class="flex-shrink-0 w-48 bg-dark-secondary rounded-xl overflow-hidden hover:scale-105 transition-transform cursor-pointer group">
+                        <div class="aspect-[3/4] relative">
+                            <img src="https://luckmedia.link/pas_barbarossa_doublemax/thumb_3_4_custom.webp" 
+                                 alt="Barbarossa" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-all"></div>
+                        </div>
+                        <div class="p-3">
+                            <h3 class="font-medium text-sm text-white">Barbarossa</h3>
+                            <p class="text-xs text-gray-400">Peter & Sons</p>
+                        </div>
+                    </div>
+
+                    <div class="flex-shrink-0 w-48 bg-dark-secondary rounded-xl overflow-hidden hover:scale-105 transition-transform cursor-pointer group">
+                        <div class="aspect-[3/4] relative">
+                            <img src="https://luckmedia.link/nlc_the_rave/thumb_3_4_custom.webp" 
+                                 alt="The Rave" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-all"></div>
+                        </div>
+                        <div class="p-3">
+                            <h3 class="font-medium text-sm text-white">The Rave</h3>
+                            <p class="text-xs text-gray-400">Nolimit City</p>
+                        </div>
+                    </div>
+
+                    <div class="flex-shrink-0 w-48 bg-dark-secondary rounded-xl overflow-hidden hover:scale-105 transition-transform cursor-pointer group">
+                        <div class="aspect-[3/4] relative">
+                            <img src="https://luckmedia.link/nlc_walk_of_shame/thumb_3_4_custom.webp" 
+                                 alt="Walk of Shame" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-all"></div>
+                        </div>
+                        <div class="p-3">
+                            <h3 class="font-medium text-sm text-white">Walk of Shame</h3>
+                            <p class="text-xs text-gray-400">Nolimit City</p>
+                        </div>
+                    </div>
+
+                    <div class="flex-shrink-0 w-48 bg-dark-secondary rounded-xl overflow-hidden hover:scale-105 transition-transform cursor-pointer group">
+                        <div class="aspect-[3/4] relative">
+                            <img src="https://luckmedia.link/aux_cherry_pop/thumb_3_4_custom.webp" 
+                                 alt="Cherry Pop" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-all"></div>
+                        </div>
+                        <div class="p-3">
+                            <h3 class="font-medium text-sm text-white">Cherry Pop</h3>
+                            <p class="text-xs text-gray-400">AvatarUX</p>
+                        </div>
+                    </div>
+
+                    <div class="flex-shrink-0 w-48 bg-dark-secondary rounded-xl overflow-hidden hover:scale-105 transition-transform cursor-pointer group">
+                        <div class="aspect-[3/4] relative">
+                            <img src="https://luckmedia.link/nlc_dj_psycho/thumb_3_4_custom.webp" 
+                                 alt="DJ Psycho" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-all"></div>
+                        </div>
+                        <div class="p-3">
+                            <h3 class="font-medium text-sm text-white">DJ Psycho</h3>
+                            <p class="text-xs text-gray-400">Nolimit City</p>
+                        </div>
+                    </div>
+
+                    <div class="flex-shrink-0 w-48 bg-dark-secondary rounded-xl overflow-hidden hover:scale-105 transition-transform cursor-pointer group">
+                        <div class="aspect-[3/4] relative">
+                            <img src="https://luckmedia.link/bab_hit_the_crown_hold_and_spin/thumb_3_4_custom.webp" 
+                                 alt="Hit the Crown" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-all"></div>
+                        </div>
+                        <div class="p-3">
+                            <h3 class="font-medium text-sm text-white">Hit the Crown Hold and Spin</h3>
+                            <p class="text-xs text-gray-400">Barbara Bang</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- @END_COMPONENT: FeaturedGames -->
+
+        <!-- @COMPONENT: CrazyBetRush -->
+        <section class="py-6 px-4">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex items-center justify-between mb-6">
+                    <div class="flex items-center space-x-3">
+                        <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/categories/casino/bonus-buy.webp" alt="CrazyBet Rush" class="w-8 h-8">
+                        <h2 class="text-2xl font-bold">CrazyBet Rush</h2>
+                    </div>
+                    <a href="#" class="text-accent-orange hover:text-orange-400 transition-colors">View all</a>
+                </div>
+                
+                <div class="game-grid flex space-x-4 overflow-x-auto pb-4">
+                    <div class="flex-shrink-0 w-48 bg-dark-secondary rounded-xl overflow-hidden hover:scale-105 transition-transform cursor-pointer group">
+                        <div class="aspect-[3/4] relative">
+                            <img src="https://luckmedia.link/pgp_sweet_bonanza_super_scatter/thumb_3_4_custom.webp" 
+                                 alt="Sweet Bonanza Super Scatter" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-all"></div>
+                        </div>
+                        <div class="p-3">
+                            <h3 class="font-medium text-sm text-white">Sweet Bonanza Super Scatter</h3>
+                            <p class="text-xs text-gray-400">Pragmatic Play</p>
+                        </div>
+                    </div>
+
+                    <div class="flex-shrink-0 w-48 bg-dark-secondary rounded-xl overflow-hidden hover:scale-105 transition-transform cursor-pointer group">
+                        <div class="aspect-[3/4] relative">
+                            <img src="https://luckmedia.link/pgp_waves_of_poseidon/thumb_3_4_custom.webp" 
+                                 alt="Waves of Poseidon" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-all"></div>
+                        </div>
+                        <div class="p-3">
+                            <h3 class="font-medium text-sm text-white">Waves of Poseidon</h3>
+                            <p class="text-xs text-gray-400">Pragmatic Play</p>
+                        </div>
+                    </div>
+
+                    <div class="flex-shrink-0 w-48 bg-dark-secondary rounded-xl overflow-hidden hover:scale-105 transition-transform cursor-pointer group">
+                        <div class="aspect-[3/4] relative">
+                            <img src="https://luckmedia.link/pgp_big_bass_bonanza_1000/thumb_3_4_custom.webp" 
+                                 alt="Big Bass Bonanza 1000" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-all"></div>
+                        </div>
+                        <div class="p-3">
+                            <h3 class="font-medium text-sm text-white">Big Bass Bonanza 1000</h3>
+                            <p class="text-xs text-gray-400">Pragmatic Play</p>
+                        </div>
+                    </div>
+
+                    <div class="flex-shrink-0 w-48 bg-dark-secondary rounded-xl overflow-hidden hover:scale-105 transition-transform cursor-pointer group">
+                        <div class="aspect-[3/4] relative">
+                            <img src="https://luckmedia.link/pgp_gates_of_olympus_super_scatter/thumb_3_4_custom.webp" 
+                                 alt="Gates of Olympus Super Scatter" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-all"></div>
+                        </div>
+                        <div class="p-3">
+                            <h3 class="font-medium text-sm text-white">Gates of Olympus Super Scatter</h3>
+                            <p class="text-xs text-gray-400">Pragmatic Play</p>
+                        </div>
+                    </div>
+
+                    <div class="flex-shrink-0 w-48 bg-dark-secondary rounded-xl overflow-hidden hover:scale-105 transition-transform cursor-pointer group">
+                        <div class="aspect-[3/4] relative">
+                            <img src="https://luckmedia.link/pgp_gates_of_hades/thumb_3_4_custom.webp" 
+                                 alt="Gates of Hades" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-all"></div>
+                        </div>
+                        <div class="p-3">
+                            <h3 class="font-medium text-sm text-white">Gates of Hades</h3>
+                            <p class="text-xs text-gray-400">Pragmatic Play</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- @END_COMPONENT: CrazyBetRush -->
+
+        <!-- @COMPONENT: Sportsbook -->
+        <section class="py-6 px-4">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex items-center justify-between mb-6">
+                    <h2 class="text-2xl font-bold">Sportsbook <span class="bg-accent-green text-xs px-2 py-1 rounded ml-2">New</span></h2>
+                    <a href="#" class="text-accent-orange hover:text-orange-400 transition-colors">View all</a>
+                </div>
+                
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+                    <div class="bg-dark-secondary rounded-xl p-4 hover:bg-dark-tertiary transition-colors cursor-pointer group">
+                        <div class="flex flex-col items-center space-y-3">
+                            <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/sports/thumbnails/basketball.png?format=webp" 
+                                 alt="Basketball" class="w-16 h-16 group-hover:scale-110 transition-transform">
+                            <div class="text-center">
+                                <h3 class="font-medium text-white">Basketball</h3>
+                                <p class="text-xs text-gray-400">Sportsbook</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-dark-secondary rounded-xl p-4 hover:bg-dark-tertiary transition-colors cursor-pointer group">
+                        <div class="flex flex-col items-center space-y-3">
+                            <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/sports/thumbnails/football.png?format=webp" 
+                                 alt="Football" class="w-16 h-16 group-hover:scale-110 transition-transform">
+                            <div class="text-center">
+                                <h3 class="font-medium text-white">Football</h3>
+                                <p class="text-xs text-gray-400">Sportsbook</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-dark-secondary rounded-xl p-4 hover:bg-dark-tertiary transition-colors cursor-pointer group">
+                        <div class="flex flex-col items-center space-y-3">
+                            <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/sports/thumbnails/cricket.png?format=webp" 
+                                 alt="Cricket" class="w-16 h-16 group-hover:scale-110 transition-transform">
+                            <div class="text-center">
+                                <h3 class="font-medium text-white">Cricket</h3>
+                                <p class="text-xs text-gray-400">Sportsbook</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-dark-secondary rounded-xl p-4 hover:bg-dark-tertiary transition-colors cursor-pointer group">
+                        <div class="flex flex-col items-center space-y-3">
+                            <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/sports/thumbnails/baseball.png?format=webp" 
+                                 alt="Baseball" class="w-16 h-16 group-hover:scale-110 transition-transform">
+                            <div class="text-center">
+                                <h3 class="font-medium text-white">Baseball</h3>
+                                <p class="text-xs text-gray-400">Sportsbook</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-dark-secondary rounded-xl p-4 hover:bg-dark-tertiary transition-colors cursor-pointer group">
+                        <div class="flex flex-col items-center space-y-3">
+                            <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/sports/thumbnails/esport.png?format=webp" 
+                                 alt="Esports" class="w-16 h-16 group-hover:scale-110 transition-transform">
+                            <div class="text-center">
+                                <h3 class="font-medium text-white">Esports</h3>
+                                <p class="text-xs text-gray-400">Sportsbook</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-dark-secondary rounded-xl p-4 hover:bg-dark-tertiary transition-colors cursor-pointer group">
+                        <div class="flex flex-col items-center space-y-3">
+                            <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/sports/thumbnails/american-football.png?format=webp" 
+                                 alt="American Football" class="w-16 h-16 group-hover:scale-110 transition-transform">
+                            <div class="text-center">
+                                <h3 class="font-medium text-white">American Football</h3>
+                                <p class="text-xs text-gray-400">Sportsbook</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-dark-secondary rounded-xl p-4 hover:bg-dark-tertiary transition-colors cursor-pointer group">
+                        <div class="flex flex-col items-center space-y-3">
+                            <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/sports/thumbnails/ice-hockey.png?format=webp" 
+                                 alt="Ice Hockey" class="w-16 h-16 group-hover:scale-110 transition-transform">
+                            <div class="text-center">
+                                <h3 class="font-medium text-white">Ice Hockey</h3>
+                                <p class="text-xs text-gray-400">Sportsbook</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-dark-secondary rounded-xl p-4 hover:bg-dark-tertiary transition-colors cursor-pointer group">
+                        <div class="flex flex-col items-center space-y-3">
+                            <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/sports/thumbnails/tennis.png?format=webp" 
+                                 alt="Tennis" class="w-16 h-16 group-hover:scale-110 transition-transform">
+                            <div class="text-center">
+                                <h3 class="font-medium text-white">Tennis</h3>
+                                <p class="text-xs text-gray-400">Sportsbook</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-dark-secondary rounded-xl p-4 hover:bg-dark-tertiary transition-colors cursor-pointer group">
+                        <div class="flex flex-col items-center space-y-3">
+                            <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/sports/thumbnails/motorsport.png?format=webp" 
+                                 alt="Motorsport" class="w-16 h-16 group-hover:scale-110 transition-transform">
+                            <div class="text-center">
+                                <h3 class="font-medium text-white">Motorsport</h3>
+                                <p class="text-xs text-gray-400">Sportsbook</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- @END_COMPONENT: Sportsbook -->
+
+        <!-- @COMPONENT: OriginalsSection -->
+        <section class="py-6 px-4">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex items-center justify-between mb-6">
+                    <div class="flex items-center space-x-3">
+                        <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/categories/casino/minigames.webp" alt="Originals" class="w-8 h-8">
+                        <h2 class="text-2xl font-bold">Originals</h2>
+                    </div>
+                    <a href="#" class="text-accent-orange hover:text-orange-400 transition-colors">View all</a>
+                </div>
+                
+                <div class="game-grid flex space-x-4 overflow-x-auto pb-4">
+                    <div class="flex-shrink-0 w-48 bg-dark-secondary rounded-xl overflow-hidden hover:scale-105 transition-transform cursor-pointer group">
+                        <div class="aspect-[3/2] relative">
+                            <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/games/cb_originals_crash/thumb_3_2.png" 
+                                 alt="Crash" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-all"></div>
+                        </div>
+                        <div class="p-3">
+                            <h3 class="font-medium text-sm text-white">Crash</h3>
+                            <p class="text-xs text-gray-400">Crazybet Originals</p>
+                        </div>
+                    </div>
+
+                    <div class="flex-shrink-0 w-48 bg-dark-secondary rounded-xl overflow-hidden hover:scale-105 transition-transform cursor-pointer group">
+                        <div class="aspect-[3/2] relative">
+                            <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/games/cb_originals_dragonstower/thumb_3_2.png" 
+                                 alt="Dragon's Tower" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-all"></div>
+                        </div>
+                        <div class="p-3">
+                            <h3 class="font-medium text-sm text-white">Dragon's Tower</h3>
+                            <p class="text-xs text-gray-400">Crazybet Originals</p>
+                        </div>
+                    </div>
+
+                    <div class="flex-shrink-0 w-48 bg-dark-secondary rounded-xl overflow-hidden hover:scale-105 transition-transform cursor-pointer group">
+                        <div class="aspect-[3/2] relative">
+                            <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/games/cb_originals_blackjack/thumb_3_2.png" 
+                                 alt="Blackjack" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-all"></div>
+                        </div>
+                        <div class="p-3">
+                            <h3 class="font-medium text-sm text-white">Blackjack</h3>
+                            <p class="text-xs text-gray-400">Crazybet Originals</p>
+                        </div>
+                    </div>
+
+                    <div class="flex-shrink-0 w-48 bg-dark-secondary rounded-xl overflow-hidden hover:scale-105 transition-transform cursor-pointer group">
+                        <div class="aspect-[3/2] relative">
+                            <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/games/cb_originals_dice/thumb_3_2.png" 
+                                 alt="Dice" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-all"></div>
+                        </div>
+                        <div class="p-3">
+                            <h3 class="font-medium text-sm text-white">Dice</h3>
+                            <p class="text-xs text-gray-400">Crazybet Originals</p>
+                        </div>
+                    </div>
+
+                    <div class="flex-shrink-0 w-48 bg-dark-secondary rounded-xl overflow-hidden hover:scale-105 transition-transform cursor-pointer group">
+                        <div class="aspect-[3/2] relative">
+                            <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/games/cb_originals_mines/thumb_3_2.png" 
+                                 alt="Mines" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-all"></div>
+                        </div>
+                        <div class="p-3">
+                            <h3 class="font-medium text-sm text-white">Mines</h3>
+                            <p class="text-xs text-gray-400">Crazybet Originals</p>
+                        </div>
+                    </div>
+
+                    <div class="flex-shrink-0 w-48 bg-dark-secondary rounded-xl overflow-hidden hover:scale-105 transition-transform cursor-pointer group">
+                        <div class="aspect-[3/2] relative">
+                            <img src="https://d1gajbvbwl5zrx.cloudfront.net/images/games/cb_originals_plinko/thumb_3_2.png" 
+                                 alt="Plinko" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-all"></div>
+                        </div>
+                        <div class="p-3">
+                            <h3 class="font-medium text-sm text-white">Plinko</h3>
+                            <p class="text-xs text-gray-400">Crazybet Originals</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- @END_COMPONENT: OriginalsSection -->
+
+    </main>
+
+    <!-- @COMPONENT: Footer -->
+    <footer class="bg-dark-secondary border-t border-gray-800 py-12 px-4 lg:ml-20">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="text-2xl font-bold mb-4">
+                        <span class="text-accent-orange">Crazy</span><span class="text-white">Bet</span>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-4">
+                        The ultimate online casino and sportsbook experience. Play responsibly.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="fab fa-telegram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="fab fa-discord text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="font-semibold mb-4">Casino</h3>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Live Casino</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Slots</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Table Games</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Originals</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="font-semibold mb-4">Sports</h3>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Football</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Basketball</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Tennis</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Esports</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="font-semibold mb-4">Support</h3>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Help Center</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Responsible Gaming</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Terms & Conditions</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-sm text-gray-400">
+                <p>&copy; 2024 CrazyBet. All rights reserved. | 18+ | Play Responsibly</p>
+            </div>
+        </div>
+    </footer>
+    <!-- @END_COMPONENT: Footer -->
+
+    <script>
+        // TODO: Implement banner carousel auto-scroll
+        // TODO: Add mobile menu toggle functionality
+        // TODO: Implement game filtering and search
+        // TODO: Add login/signup modal functionality
+        // TODO: Implement language selector dropdown
+        
+        (function() {
+            // Basic mobile menu toggle
+            const menuButton = document.querySelector('.md\\:hidden button');
+            if (menuButton) {
+                menuButton.addEventListener('click', function() {
+                    // TODO: Show/hide mobile navigation menu
+                    console.log('Mobile menu toggle clicked');
+                });
+            }
+
+            // Game card hover effects
+            const gameCards = document.querySelectorAll('.game-grid > div, .grid > div');
+            gameCards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'scale(1.05)';
+                });
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'scale(1)';
+                });
+            });
+
+            // Banner carousel auto-scroll
+            const bannerCarousel = document.querySelector('.banner-carousel');
+            if (bannerCarousel) {
+                let scrollAmount = 0;
+                const maxScroll = bannerCarousel.scrollWidth - bannerCarousel.clientWidth;
+                
+                // TODO: Implement auto-scroll with pause on hover
+                setInterval(() => {
+                    if (!bannerCarousel.matches(':hover')) {
+                        scrollAmount += 400;
+                        if (scrollAmount > maxScroll) {
+                            scrollAmount = 0;
+                        }
+                        bannerCarousel.scrollTo({
+                            left: scrollAmount,
+                            behavior: 'smooth'
+                        });
+                    }
+                }, 5000);
+            }
+        })();
+    </script>
+</body>
+</html>

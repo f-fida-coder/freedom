@@ -80,39 +80,39 @@ export const crazyBetRushGames: Game[] = [
 export const originalsGames: Game[] = [
   {
     image: "https://d1gajbvbwl5zrx.cloudfront.net/images/games/cb_originals_crash/thumb_3_2.png",
-    name: "Crash",
-    provider: "Crazybet Originals",
-    href: "/slot/crazybet-originals-crash"
+    name: "Freedom Crash",
+    provider: "FreedomSlots Originals",
+    href: "/slot/freedomslots-originals-crash"
   },
   {
     image: "https://d1gajbvbwl5zrx.cloudfront.net/images/games/cb_originals_dragonstower/thumb_3_2.png",
-    name: "Dragon's Tower",
-    provider: "Crazybet Originals",
-    href: "/slot/crazybet-originals-dragonstower"
+    name: "Freedom Tower",
+    provider: "FreedomSlots Originals",
+    href: "/slot/freedomslots-originals-dragonstower"
   },
   {
     image: "https://d1gajbvbwl5zrx.cloudfront.net/images/games/cb_originals_blackjack/thumb_3_2.png",
-    name: "Blackjack",
-    provider: "Crazybet Originals",
-    href: "/slot/crazybet-originals-blackjack"
+    name: "Premium Blackjack",
+    provider: "FreedomSlots Originals",
+    href: "/slot/freedomslots-originals-blackjack"
   },
   {
     image: "https://d1gajbvbwl5zrx.cloudfront.net/images/games/cb_originals_dice/thumb_3_2.png",
-    name: "Dice",
-    provider: "Crazybet Originals",
-    href: "/slot/crazybet-originals-dice"
+    name: "Golden Dice",
+    provider: "FreedomSlots Originals",
+    href: "/slot/freedomslots-originals-dice"
   },
   {
     image: "https://d1gajbvbwl5zrx.cloudfront.net/images/games/cb_originals_mines/thumb_3_2.png",
-    name: "Mines",
-    provider: "Crazybet Originals",
-    href: "/slot/crazybet-originals-mines"
+    name: "Freedom Mines",
+    provider: "FreedomSlots Originals",
+    href: "/slot/freedomslots-originals-mines"
   },
   {
     image: "https://d1gajbvbwl5zrx.cloudfront.net/images/games/cb_originals_plinko/thumb_3_2.png",
-    name: "Plinko",
-    provider: "Crazybet Originals",
-    href: "/slot/crazybet-originals-plinko"
+    name: "Premium Plinko",
+    provider: "FreedomSlots Originals",
+    href: "/slot/freedomslots-originals-plinko"
   }
 ];
 

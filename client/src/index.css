@@ -29,7 +29,7 @@
   --chart-4: hsl(280, 65%, 60%);
   --chart-5: hsl(340, 75%, 55%);
 
-  /* Custom colors for CrazyBet theme */
+  /* Custom colors for FreedomSlots premium theme */
   --dark-primary: hsl(220, 18%, 6%);
   --dark-secondary: hsl(218, 15%, 11%);
   --dark-tertiary: hsl(218, 15%, 21%);
@@ -37,6 +37,7 @@
   --accent-purple: hsl(262, 83%, 58%);
   --accent-orange: hsl(22, 89%, 52%);
   --accent-green: hsl(142, 76%, 36%);
+  --accent-gold: hsl(45, 100%, 51%);
 
   --font-sans: 'Inter', sans-serif;
   --radius: 0.75rem;
@@ -124,4 +125,75 @@
   .accent-green {
     background-color: var(--accent-green);
   }
+  
+  .accent-gold {
+    background-color: var(--accent-gold);
+  }
+
+  /* Premium animations */
+  .animate-fade-in {
+    animation: fadeIn 0.6s ease-out forwards;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.8s ease-out forwards;
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.5s ease-out forwards;
+  }
+
+  .animate-glow {
+    animation: glow 2s ease-in-out infinite alternate;
+  }
+
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+
+  .backdrop-blur-premium {
+    backdrop-filter: blur(8px) saturate(180%);
+  }
+
+  .gradient-border {
+    position: relative;
+    background: linear-gradient(145deg, var(--dark-secondary), var(--dark-tertiary));
+  }
+
+  .gradient-border::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    padding: 1px;
+    background: linear-gradient(145deg, var(--accent-orange), var(--accent-purple));
+    border-radius: inherit;
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask-composite: xor;
+    -webkit-mask-composite: xor;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes glow {
+  from { box-shadow: 0 0 5px var(--accent-orange), 0 0 10px var(--accent-orange), 0 0 15px var(--accent-orange); }
+  to { box-shadow: 0 0 10px var(--accent-orange), 0 0 20px var(--accent-orange), 0 0 30px var(--accent-orange); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
 }

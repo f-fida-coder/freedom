@@ -15,19 +15,25 @@ export default function CasinoCategories() {
   ];
 
   return (
-    <section className="py-6 px-4">
+    <section className="py-6 px-4 animate-fade-in">
       <div className="max-w-7xl mx-auto">
-        <h2 className="text-2xl font-bold mb-6">Casino Games</h2>
+        <h2 className="text-2xl font-bold mb-6 animate-slide-up text-accent-gold">
+          Premium Casino Games
+        </h2>
         <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 xl:grid-cols-8 gap-4">
           {categories.map((category, index) => (
-            <div key={index} className="bg-dark-secondary rounded-xl p-4 hover:bg-dark-tertiary transition-colors cursor-pointer group">
+            <div 
+              key={index} 
+              className="gradient-border bg-dark-secondary rounded-xl p-4 hover:bg-dark-tertiary transition-all duration-300 cursor-pointer group animate-scale-in hover:scale-105 hover:shadow-xl"
+              style={{ animationDelay: `${index * 0.05}s` }}
+            >
               <a href={category.href} className="flex flex-col items-center space-y-2">
                 <img 
                   src={category.icon} 
                   alt={category.label} 
-                  className="w-12 h-12 group-hover:scale-110 transition-transform"
+                  className="w-12 h-12 group-hover:scale-125 transition-all duration-300 filter group-hover:brightness-125"
                 />
-                <span className="text-sm font-medium text-center">{category.label}</span>
+                <span className="text-sm font-medium text-center group-hover:text-accent-orange transition-colors duration-300">{category.label}</span>
               </a>
             </div>
           ))}

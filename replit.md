@@ -1,6 +1,6 @@
 # Overview
 
-CrazyBet is a modern online casino and sports betting platform built as a full-stack web application. The platform features a React-based frontend with a sleek, dark-themed UI design, offering users access to various casino games, live casino experiences, and sports betting options. The application is structured as a monorepo with shared components and follows a component-driven architecture using shadcn/ui components and Tailwind CSS for styling.
+FreedomSlots is a premium online casino and sports betting platform built as a full-stack web application. The platform features a React-based frontend with a sleek, dark-themed UI design enhanced with premium animations and gold accents, offering users access to various casino games, live casino experiences, and sports betting options. The application includes Replit authentication, language selection, payment gateway display, and premium visual effects. The application is structured as a monorepo with shared components and follows a component-driven architecture using shadcn/ui components and Tailwind CSS for styling.
 
 # User Preferences
 
@@ -29,6 +29,8 @@ Preferred communication style: Simple, everyday language.
 - **Schema Management**: Shared schema definitions in `/shared` directory
 - **Migrations**: Drizzle Kit for database migrations
 - **Validation**: Zod for runtime schema validation
+- **Authentication**: Replit authentication with PostgreSQL session storage
+- **User Management**: Database-based user storage with profile management
 
 ## UI Design System
 - **Theme**: Dark-themed casino aesthetic with orange, blue, and purple accent colors
